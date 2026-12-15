@@ -71,7 +71,13 @@ describe('autoUpdate.repo', () => {
   it('moves a config saved under the old repository name to the new one', () => {
     const dir = tempDir();
     writeFileSync(configPath(dir), JSON.stringify({ autoUpdate: { repo: 'drmuzikbpn/claude-utilization-mcp' } }));
-    expect(loadConfig(dir).autoUpdate.repo).toBe('drmuzikbpn/usage-deck');
+    expect(loadConfig(dir).autoUpdate.repo).toBe('alanseales/usage-deck');
+  });
+
+  it('moves a config saved under the owner account\'s old name to the new one', () => {
+    const dir = tempDir();
+    writeFileSync(configPath(dir), JSON.stringify({ autoUpdate: { repo: 'drmuzikbpn/usage-deck' } }));
+    expect(loadConfig(dir).autoUpdate.repo).toBe('alanseales/usage-deck');
   });
 
   it('leaves any other repository alone (forks)', () => {
@@ -81,7 +87,7 @@ describe('autoUpdate.repo', () => {
   });
 
   it('defaults to the new name', () => {
-    expect(loadConfig(tempDir()).autoUpdate.repo).toBe('drmuzikbpn/usage-deck');
+    expect(loadConfig(tempDir()).autoUpdate.repo).toBe('alanseales/usage-deck');
   });
 });
 

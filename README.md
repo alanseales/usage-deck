@@ -13,7 +13,7 @@ and Android.
 
 **[Get Usage Deck free on the App Store](https://apps.apple.com/us/app/usage-deck/id6818383053)** — iPhone + Apple Watch
 
-[![CI](https://github.com/drmuzikbpn/usage-deck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/drmuzikbpn/usage-deck/actions/workflows/ci.yml)
+[![CI](https://github.com/alanseales/usage-deck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/alanseales/usage-deck/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![macOS | Linux | Windows](https://img.shields.io/badge/runs%20on-macOS%20%7C%20Linux%20%7C%20Windows-555)
 ![Node 20+](https://img.shields.io/badge/node-20%2B-339933)
@@ -64,7 +64,7 @@ You need **Node 20+** (22 or later to build without engine warnings) and **Claud
 in on the machine.
 
 ```bash
-git clone https://github.com/drmuzikbpn/usage-deck.git
+git clone https://github.com/alanseales/usage-deck.git
 cd usage-deck
 npm ci && npm run build
 node bin/claude-usage install
@@ -114,7 +114,7 @@ It needs the [.NET 9 SDK](https://dotnet.microsoft.com/download/dotnet/9.0) and 
 signed in, but no Node. In PowerShell:
 
 ```powershell
-git clone https://github.com/drmuzikbpn/usage-deck.git
+git clone https://github.com/alanseales/usage-deck.git
 cd usage-deck\windows
 .\build.ps1                       # runs the tests, then publishes to .\publish
 .\publish\usagebar.exe install    # asks before each step
@@ -133,8 +133,8 @@ It shows limits only for now: no token spend, sessions, pause or phone pairing y
      run as the kiosk launcher on a spare phone on your desk or wall (Device Owner, so it can
      stay pinned on screen and update itself). That is why it asks for location (Android
      requires it to read the Wi-Fi network name) and permission to install packages (its own
-     signed updates). Set-up: [device setup guide](https://github.com/drmuzikbpn/usage-deck/blob/usage-android/docs/device-setup.md);
-     APK from the [`deck-` releases](https://github.com/drmuzikbpn/usage-deck/releases?q=deck-&expanded=true).
+     signed updates). Set-up: [device setup guide](https://github.com/alanseales/usage-deck/blob/usage-android/docs/device-setup.md);
+     APK from the [`deck-` releases](https://github.com/alanseales/usage-deck/releases?q=deck-&expanded=true).
 2. On each machine you want to see, turn on LAN access (an interactive install offers it), then
    pair:
 
@@ -190,8 +190,8 @@ All screenshots use made-up demo data.
 | [**Full guide**](docs/guide.md) | Every command, the hook, MCP tools, status line, configuration, auto-update, troubleshooting |
 | [**Security model**](docs/security.md) · [**SECURITY.md**](SECURITY.md) | What the token protects, pinning, signed releases, how to report a vulnerability |
 | [**HTTP API**](docs/api.md) | Every endpoint, error envelope and the live event stream, for building your own client |
-| [**iPhone & Apple Watch app**](https://github.com/drmuzikbpn/usage-deck/tree/usage-ios) | Source on the `usage-ios` branch |
-| [**Android app**](https://github.com/drmuzikbpn/usage-deck/tree/usage-android) | Source on the `usage-android` branch |
+| [**iPhone & Apple Watch app**](https://github.com/alanseales/usage-deck/tree/usage-ios) | Source on the `usage-ios` branch |
+| [**Android app**](https://github.com/alanseales/usage-deck/tree/usage-android) | Source on the `usage-android` branch |
 | [**Contributing**](CONTRIBUTING.md) · [**Changelog**](CHANGELOG.md) | How to build, test and send a change |
 
 ## License

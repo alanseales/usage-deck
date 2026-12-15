@@ -195,7 +195,7 @@ describe('renderMenubar', () => {
       expect(d?.title).toBe('Usage Deck');
       expect(d?.message).toContain('claude-usage 0.1.170');
       expect(d?.message).toContain('Not affiliated with, endorsed by, or sponsored by Anthropic.');
-      expect(d?.links.map((l) => l.url)).toEqual(['https://github.com/drmuzikbpn/usage-deck', 'https://apps.apple.com/us/app/usage-deck/id6818383053']);
+      expect(d?.links.map((l) => l.url)).toEqual(['https://github.com/alanseales/usage-deck', 'https://apps.apple.com/us/app/usage-deck/id6818383053']);
     });
 
     it('opens through osascript with the text as argv, never inside the script', async () => {
@@ -215,7 +215,7 @@ describe('renderMenubar', () => {
       const script = (osa ?? []).filter((_, i, a) => a[i - 1] === '-e').join('\n');
       expect(script).not.toContain('Anthropic');
       expect(osa?.slice(-3)).toEqual(['GitHub', 'App Store', 'OK']);
-      expect(open).toEqual(['/usr/bin/open', 'https://github.com/drmuzikbpn/usage-deck']);
+      expect(open).toEqual(['/usr/bin/open', 'https://github.com/alanseales/usage-deck']);
     });
 
     it('opens nothing else when the button is OK', async () => {
@@ -238,7 +238,7 @@ describe('renderMenubar', () => {
     expect(script).toContain('# <xbar.title>Usage Deck</xbar.title>');
     expect(script).toContain('# <xbar.author>Even Seal Productions</xbar.author>');
     expect(script).toContain('Not affiliated with, endorsed by, or sponsored by Anthropic.</xbar.desc>');
-    expect(script).toContain('# <xbar.abouturl>https://github.com/drmuzikbpn/usage-deck</xbar.abouturl>');
+    expect(script).toContain('# <xbar.abouturl>https://github.com/alanseales/usage-deck</xbar.abouturl>');
   });
 
   it('lists the other limits, so a dot they cause is explained', () => {
