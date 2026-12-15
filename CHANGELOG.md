@@ -4,6 +4,13 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+### Changed (updates)
+- The GitHub owner is now `alanseales` (renamed from `drmuzikbpn`). Updates, links and the menu
+  bar point at `alanseales/usage-deck`, and a config that saved the old name moves to the new one
+  on load. GitHub redirects the old name meanwhile, so nothing broke. The LaunchAgent label
+  `com.github.drmuzikbpn.claude-usage` and the package name stay as they are: renaming the label
+  would strand installed services.
+
 ### Fixed (service)
 - A stray SIGTERM no longer keeps the daemon down. `serve` exits 143 after one, so launchd and
   systemd relaunch it; `configure service off`, `uninstall`, shutdown and logout still stop it,

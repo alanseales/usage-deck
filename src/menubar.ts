@@ -30,7 +30,7 @@ export const PLUGIN_RECORD = 'menubar-plugin';
 const DEFAULTS_BIN = '/usr/bin/defaults';
 const OSASCRIPT_BIN = '/usr/bin/osascript';
 const OPEN_BIN = '/usr/bin/open';
-export const REPO_URL = 'https://github.com/drmuzikbpn/usage-deck';
+export const REPO_URL = 'https://github.com/alanseales/usage-deck';
 export const APP_STORE_URL = 'https://apps.apple.com/us/app/usage-deck/id6818383053';
 export const ABOUT_DESC =
   'Your Claude account limits and the claude-usage service, in the menu bar. Works with Claude Code. Not affiliated with, endorsed by, or sponsored by Anthropic.';
@@ -295,7 +295,7 @@ export function pluginScript(nodePath: string, binPath: string): string {
     '# Written by `claude-usage menubar --install`; removed by `claude-usage uninstall`.',
     '# <xbar.title>Usage Deck</xbar.title>',
     '# <xbar.author>Even Seal Productions</xbar.author>',
-    '# <xbar.author.github>drmuzikbpn</xbar.author.github>',
+    '# <xbar.author.github>alanseales</xbar.author.github>',
     `# <xbar.desc>${ABOUT_DESC}</xbar.desc>`,
     `# <xbar.abouturl>${REPO_URL}</xbar.abouturl>`,
     '# <swiftbar.hideRunInTerminal>true</swiftbar.hideRunInTerminal>',
