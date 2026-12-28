@@ -17,4 +17,4 @@ pre-commit:
     # Set up once with `brew install ggshield` and `ggshield auth login` (see CONTRIBUTING.md).
     # A confirmed false positive: `ggshield secret ignore --last-found`, never --no-verify.
     ggshield:
-      run: ggshield secret scan pre-commit
+      run: sh scripts/hooks/secret-scan.sh # gitleaks takes over while the monthly quota is used up
