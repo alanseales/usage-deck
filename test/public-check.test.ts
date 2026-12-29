@@ -194,7 +194,7 @@ describe('scripts/public-check.sh', () => {
 
   it('lefthook requires the ggshield secret scan, with no skip when it is missing', () => {
     const hook = readFileSync(join(ROOT, 'lefthook.yml'), 'utf8');
-    expect(hook).toMatch(/^\s+run: ggshield secret scan pre-commit$/m);
+    expect(hook).toMatch(/^\s+run: sh scripts\/hooks\/secret-scan\.sh( #.*)?$/m);
     expect(hook).not.toContain('command -v ggshield');
     expect(hook).not.toMatch(/skipped/);
   });

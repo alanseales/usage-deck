@@ -66,8 +66,10 @@ prints an `allow-scripts` warning), run `npx lefthook install` yourself.
 
 The secret scan is required: a commit fails on a machine without GitGuardian's `ggshield`. Set it
 up once with `brew install ggshield` (or `pipx install ggshield`) and `ggshield auth login`, which
-needs a free GitGuardian account. Clear a confirmed false positive with
-`ggshield secret ignore --last-found`; never commit with `--no-verify`.
+needs a free GitGuardian account. While its monthly quota is used up, `scripts/hooks/secret-scan.sh`
+scans with [gitleaks](https://github.com/gitleaks/gitleaks) instead (`brew install gitleaks`).
+Clear a confirmed false positive with `ggshield secret ignore --last-found`; never commit with
+`--no-verify`.
 
 Every commit also carries a `Ship-Attest` trailer, the record that the maintainer's `/myship`
 review ran on exactly that change. Commit as: `git add`, then
